@@ -143,39 +143,6 @@ a{
 
 
 /* ==========================================================
-   SOCIAL ICONS
-========================================================== */
-
-.social-icons{
-
-    display:flex;
-
-    gap:22px;
-
-}
-
-.social-icons a{
-
-    color:#f5f2ed;
-
-    font-size:1.35rem;
-
-    transition:
-        color .3s ease,
-        transform .3s ease;
-
-}
-
-.social-icons a:hover{
-
-    color:#d8c7a0;
-
-    transform:translateY(-2px);
-
-}
-
-
-/* ==========================================================
    PAGE LAYOUT
 ========================================================== */
 
@@ -579,12 +546,6 @@ body.home .featured-image{
     .main-nav a{
 
         font-size:1rem;
-
-    }
-
-    .social-icons{
-
-        gap:16px;
 
     }
 
