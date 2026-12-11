@@ -761,3 +761,59 @@ body.home .featured-image{
     color:#e48a8a;
 
 }
+
+
+/* ==========================================================
+   SITE LOGO  (handwritten signature = home button)
+========================================================== */
+
+.site-title{
+
+    line-height:0;
+
+}
+
+.site-logo{
+
+    display:block;
+
+    height:62px;
+    width:auto;
+
+    opacity:.95;
+
+    transition:
+        opacity .3s ease,
+        transform .3s ease;
+
+}
+
+.site-title a:hover .site-logo{
+
+    opacity:1;
+
+    transform:translateY(-1px);
+
+}
+
+
+@media(max-width:900px){
+
+    .site-logo{
+
+        height:52px;
+
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .site-logo{
+
+        height:44px;
+
+    }
+
+}
