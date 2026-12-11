@@ -1,4 +1,13 @@
 const artworks = [
+
+    {
+        image: "../paintings/pic1.jpg",
+        title: "Artist",
+        year: "2016",
+        medium: "Acrylic on Canvas",
+        caption: ""
+    },
+
     {
         image: "../paintings/p2016_4.jpg",
         title: "Winter Charm",
@@ -27,6 +36,7 @@ const artworks = [
         medium: "Acrylic on Paper",
         caption: "Her doll was exhausted from playing all day."
     },
+
     {
         image: "../paintings/p2013_2.jpg",
         title: "Bottle Life",
@@ -34,6 +44,15 @@ const artworks = [
         medium: "Watercolor on paper",
         caption: "This was for a novel cover."
     },
+
+    {
+        image: "../paintings/pic3.jpg",
+        title: "Freedom",
+        year: "2015",
+        medium: "Acrylic on Canvas",
+        caption: ""
+    },
+
     {
         image: "../paintings/p2019.jpg",
         title: "Smashed",
@@ -48,6 +67,15 @@ const artworks = [
         medium: "Acrylic on Canvas",
         caption: "This painting was inspired by the song 'Khelicho e bishwa loe' by our national poet Kazi Nazrul Islam."
     },
+
+    {
+        image: "../paintings/pic2.jpg",
+        title: "Random guy from the internet",
+        year: "2015",
+        medium: "Acrylic on Canvas",
+        caption: "His cute expressions lingered in my mind for a long time."
+    },
+
     {
         image: "../paintings/p2023.jpg",
         title: "Debi Matangi",
