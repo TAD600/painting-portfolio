@@ -11,21 +11,21 @@ const artworks = [
         title: "Dorya",
         year: "2023",
         medium: "Acrylic on Canvas",
-        caption: "When I was away from her, I may have flown sometimes just to see that face. She may have ignored or wondered. But I was there."
+        caption: "Mom sometimes flew to her."
     },
     {
         image: "../paintings/p2024_2.jpg",
         title: "Thoughts",
         year: "2024",
         medium: "Acrylic on Canvas",
-        caption: "After one of the most difficult periods of self-discovery and an unsuccessful academic application, I tried to find closure through this painting."
+        caption: "When she fell from the grace to the pit, she saw the pit like this."
     },
     {
-        image: "../paintings/p2025.jpg",
+        image: "../paintings/p2025a.jpg",
         title: "Tired",
         year: "2025",
         medium: "Acrylic on Paper",
-        caption: "This was one of my daughter's toys. One day it sat on my table looking unexpectedly exhausted."
+        caption: "Her doll was exhausted from playing all day."
     },
     {
         image: "../paintings/p2013_2.jpg",
@@ -176,6 +176,14 @@ const artworks = [
         title: "Study time",
         year: "2026",
         medium: "Charcoal on paper",
+        caption: ""
+    },
+
+    {
+        image: "../paintings/pic2008.jpg",
+        title: "Study time",
+        year: "2008",
+        medium: "Pencil on paper",
         caption: ""
     }
 ];
