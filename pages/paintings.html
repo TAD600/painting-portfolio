@@ -17,6 +17,7 @@
           href="../style.css">
 
     <!-- Fonts -->
+
     <link rel="preconnect"
           href="https://fonts.googleapis.com">
 
@@ -28,6 +29,7 @@
           rel="stylesheet">
 
     <!-- Bootstrap Icons -->
+
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
@@ -36,20 +38,50 @@
 <body>
 
     <!-- ==========================================================
-         HEADER
+         HEADER  (name = home button, tabs beside it)
     =========================================================== -->
 
     <header class="topbar">
 
-        <h1 class="site-title">
+        <div class="brand">
 
-            <a href="../index.html">
+            <h1 class="site-title">
 
-                Tahia Anan Dhira
+                <a href="../index.html">
 
-            </a>
+                    Tahia Anan Dhira
 
-        </h1>
+                </a>
+
+            </h1>
+
+            <nav class="main-nav">
+
+                <ul>
+
+                    <li>
+                        <a href="paintings.html" class="active">
+                            Paintings
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="drawings.html">
+                            Drawings
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="illustrations.html">
+                            Illustrations
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
 
         <div class="social-icons">
 
@@ -82,52 +114,10 @@
 
 
     <!-- ==========================================================
-         MAIN LAYOUT
+         GALLERY
     =========================================================== -->
 
     <div class="layout">
-
-        <!-- Sidebar -->
-
-        <aside class="sidebar">
-
-            <nav>
-
-                <ul>
-
-                    <li>
-                        <a href="../index.html">
-                            Home
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="paintings.html"
-                           class="active">
-                            Paintings
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="drawings.html">
-                            Drawings
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="illustrations.html">
-                            Illustrations
-                        </a>
-                    </li>
-
-                </ul>
-
-            </nav>
-
-        </aside>
-
-
-        <!-- Gallery -->
 
         <main id="gallery"></main>
 
@@ -165,7 +155,7 @@
 
                     <span id="viewer-year"></span>
 
-                    •
+                    &bull;
 
                     <span id="viewer-medium"></span>
 
