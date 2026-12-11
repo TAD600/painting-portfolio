@@ -53,7 +53,7 @@ const artworks = [
         title: "Debi Matangi",
         year: "2023",
         medium: "Acrylic on Canvas",
-        caption: "This painting emerged from a period of relentless overthinking. During that time, I found comfort in conversations with anonymous astrologers on a mobile app; strangers whose words, however transactional, often felt unexpectedly reassuring. One of them suggested that I keep an image of Debi Matangi, a fierce and unconventional manifestation of Saraswati. I may not fully understand her mythology, but I was drawn to her boldness and her indifference to conventional ideas of purity. Painting her became a form of closure; a way of leaving behind a period of impulsiveness, uncertainty, and emotional excess."
+        caption: "This painting emerged from a period of relentless overthinking, while I found comfort in conversations with anonymous astrologers on a mobile app; strangers whose words, however transactional, often felt unexpectedly reassuring. One of them suggested that I keep an image of Debi Matangi, a fierce and unconventional manifestation of Saraswati. I may not fully understand her mythology, but I was drawn to her boldness and her indifference to conventional ideas of purity."
     },
     {
         image: "../paintings/p2024.jpg",
@@ -72,7 +72,7 @@ const artworks = [
     {
         image: "../paintings/pic2014.jpg",
         title: "Eon",
-        year: "2016",
+        year: "2014",
         medium: "Pencil on Paper",
         caption: ""
     },
@@ -139,20 +139,15 @@ const artworks = [
         medium: "Pencil on paper",
         caption: "It was for a poetry book cover."
     },
-    {
-        image: "../paintings/p2010.jpg",
-        title: "Falling",
-        year: "2010",
-        medium: "Ink on paper",
-        caption: "Experimented with my china ink at the time."
-    },
+
     {
         image: "../paintings/p2025.jpg",
         title: "Wisdom",
-        year: "2025",
+        year: "2026",
         medium: "Charcoal on paper",
         caption: ""
     },
+
     {
         image: "../paintings/pic2025a.jpg",
         title: "Sleep",
@@ -167,6 +162,15 @@ const artworks = [
         medium: "Charcoal on paper",
         caption: ""
     },
+
+   {
+        image: "../paintings/p2010.jpg",
+        title: "Falling",
+        year: "2010",
+        medium: "Ink on paper",
+        caption: "Experimented with my china ink at the time."
+    },
+
     {
         image: "../paintings/pic2026.jpg",
         title: "Study time",
