@@ -19,6 +19,34 @@ const artworks = [
     year: "2010",
     medium: "Ink on paper",
     caption: "Experimented with my china ink at the time."
+},
+{
+    image: "../drawings/p2025.jpg",
+    title: "Wisdom",
+    year: "2025",
+    medium: "Charcoal on paper",
+    caption: ""
+},
+{
+    image: "../drawings/pic2025a.jpg",
+    title: "Sleep",
+    year: "2025",
+    medium: "Charcoal on paper",
+    caption: ""
+},
+{
+    image: "../drawings/pic2025b.jpg",
+    title: "Bou",
+    year: "2025",
+    medium: "Charcoal on paper",
+    caption: ""
+},
+{
+    image: "../drawings/pic2026.jpg",
+    title: "Study time",
+    year: "2026",
+    medium: "Charcoal on paper",
+    caption: ""
 }
 
 ];

@@ -22,7 +22,7 @@
 
 body{
 
-    background:#382f41;
+    background:#000000;
     color:#f5f2ed;
     font-family:'Source Sans 3',sans-serif;
     min-height:100vh;
@@ -67,7 +67,7 @@ a{
 
     font-family:'EB Garamond',serif;
 
-    font-size:3.4rem;
+    font-size:2.6rem;
 
     font-weight:600;
 
@@ -507,7 +507,7 @@ a{
 
     .site-title a{
 
-        font-size:2.2rem;
+        font-size:1.8rem;
 
     }
 
