@@ -3,7 +3,7 @@ const artworks = [
     {
         image: "../paintings/pic1.jpg",
         title: "Artist",
-        year: "2016",
+        year: "2019",
         medium: "Acrylic on Canvas",
         caption: ""
     },
@@ -114,7 +114,7 @@ const artworks = [
     {
         image: "../paintings/p2020.jpg",
         title: "Eon",
-        year: "2016",
+        year: "2020",
         medium: "Acrylic on Canvas",
         caption: ""
     },
