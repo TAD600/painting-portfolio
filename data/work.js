@@ -191,22 +191,6 @@ const artworks = [
         caption: ""
     },
 
-   {
-        image: "../paintings/p2010.jpg",
-        title: "Falling",
-        year: "2010",
-        medium: "Ink on paper",
-        caption: "Experimented with my china ink at the time."
-    },
-
-    {
-        image: "../paintings/pic2026.jpg",
-        title: "Study time",
-        year: "2026",
-        medium: "Charcoal on paper",
-        caption: ""
-    },
-
     {
         image: "../paintings/pic2008.jpg",
         title: "Study time",
