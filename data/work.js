@@ -193,7 +193,7 @@ const artworks = [
 
     {
         image: "../paintings/pic2008.jpg",
-        title: "Study time",
+        title: "Eon",
         year: "2008",
         medium: "Pencil on paper",
         caption: ""

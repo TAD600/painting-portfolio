@@ -92,21 +92,21 @@ const artworks = [
 },
 {
     image: "../illustrations/mach_kheko.jpg",
-    title: "Mach kheko bhut",
-    year: "2016",
-    medium: "Watercolor on paper",
-    caption: "For Bhoot Jokhon Bondhu"
-},
-{
-    image: "../illustrations/mach_kheko2.jpg",
     title: "Mach kheko bhut 1",
     year: "2016",
     medium: "Watercolor on paper",
     caption: "For Bhoot Jokhon Bondhu"
 },
 {
-    image: "../illustrations/bhut2.jpg",
+    image: "../illustrations/mach_kheo2.jpg",
     title: "Mach kheko bhut 2",
+    year: "2016",
+    medium: "Watercolor on paper",
+    caption: "For Bhoot Jokhon Bondhu"
+},
+{
+    image: "../illustrations/bhut2.jpg",
+    title: "Mach kheko bhut 3",
     year: "2016",
     medium: "Watercolor on paper",
     caption: "For Bhoot Jokhon Bondhu"
